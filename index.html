@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Social News</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        header{
+            background: linear-gradient(90deg, #ff0066, #0066ff);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1{
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+
+        header p{
+            font-size: 20px;
+        }
+
+        nav{
+            background-color: #111827;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover{
+            color: #00c6ff;
+        }
+
+        main{
+            width: 90%;
+            max-width: 1300px;
+            margin: 40px auto;
+        }
+
+        .banner{
+            background-color: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 50px;
+        }
+
+        .banner img{
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .banner-texto{
+            padding: 35px;
+        }
+
+        .banner-texto h2{
+            font-size: 38px;
+            color: #0066ff;
+            margin-bottom: 20px;
+        }
+
+        .banner-texto p{
+            font-size: 20px;
+            line-height: 1.7;
+        }
+
+        .titulo h2{
+            font-size: 38px;
+            color: #111827;
+            margin-bottom: 30px;
+        }
+
+        .noticias{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .card{
+            background-color: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .card img{
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .conteudo{
+            padding: 25px;
+        }
+
+        .conteudo h3{
+            color: #0066ff;
+            margin-bottom: 15px;
+        }
+
+        .conteudo button{
+            padding: 12px 22px;
+            border: none;
+            background-color: #0066ff;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        footer{
+            background-color: #111827;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Social News</h1>
+    <p>Notícias atualizadas sobre Instagram, TikTok e YouTube</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="pages/sobre.html">Sobre</a>
+    <a href="pages/contato.html">Contato</a>
+</nav>
+
+<main>
+
+    <section class="banner">
+        <div class="banner-texto">
+            <h2>As redes sociais continuam dominando a internet em 2026</h2>
+            <p>
+                Instagram, TikTok e YouTube seguem como as plataformas mais utilizadas do mundo.
+            </p>
+        </div>
+    </section>
+
+    <section class="titulo">
+        <h2>Últimas Notícias</h2>
+    </section>
+
+    <section class="noticias">
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1611262588024-d12430b98920?q=80&w=1200&auto=format&fit=crop">
+            <div class="conteudo">
+                <h3>Instagram lança novas funções</h3>
+                <p>Novas ferramentas de edição e melhorias nos Reels.</p>
+                <button>Ler notícia</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://t2.tudocdn.net/655140?w=1200&h=1200">
+            <div class="conteudo">
+                <h3>TikTok bate recorde mundial</h3>
+                <p>Bilhões de visualizações diárias.</p>
+                <button>Ler notícia</button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLTezlyg8TszXn2jqFNoIjYpg1Xb_d2L82vw&s">
+            <div class="conteudo">
+                <h3>YouTube Shorts cresce rapidamente</h3>
+                <p>Concorrendo com Reels e TikTok.</p>
+                <button>Ler notícia</button>
+            </div>
+        </article>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Social News - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
